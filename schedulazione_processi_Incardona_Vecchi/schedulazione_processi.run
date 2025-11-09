@@ -1,0 +1,6 @@
+reset;
+option solver gurobi;
+model schedulazione_processi.MOD;
+data simulazione3.DAT;
+solve;
+display s;
